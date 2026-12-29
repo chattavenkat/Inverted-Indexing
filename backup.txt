@@ -1,0 +1,16 @@
+#INDEX;WORD;FILE COUNT;FILE NAME;WORD COUNT#
+#0;am;1;file3.txt;1;#
+#2;Chandra;1;file1.txt;1;#
+#2;completed;1;file3.txt;1;#
+#6;graduation;1;file3.txt;1;#
+#7;hi;2;file1.txt;1;file2.txt;1;#
+#7;hello;1;file1.txt;2;#
+#7;Hi;1;file1.txt;1;#
+#8;I;1;file3.txt;1;#
+#8;i;1;file3.txt;1;#
+#12;my;1;file3.txt;1;#
+#13;narasimha,;1;file3.txt;1;#
+#17;recently;1;file3.txt;1;#
+#21;venkata;1;file3.txt;1;#
+#26;123que;1;file2.txt;1;#
+#26;&;1;file2.txt;1;#
